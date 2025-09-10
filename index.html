@@ -495,7 +495,7 @@
                     <div class="status-indicator"></div>
                 </div>
                 <div class="header-text">
-                    <h1>Goodwins AI Assistant</h1>
+                    <h1>IU AI Assistant</h1>
                     <p>How can I help you today?</p>
                 </div>
             </div>
@@ -504,7 +504,7 @@
         <div class="messages" id="messages">
             <div class="welcome-message">
                 <i class="fas fa-comments"></i>
-                <h3>Welcome to Goodwins!</h3>
+                <h3>Welcome to Iqra Uni chatbot!</h3>
                 <p>I'm your AI assistant. Feel free to ask me anything about our services, products, or how I can help you today.</p>
             </div>
         </div>
@@ -611,7 +611,7 @@
             showTypingIndicator();
 
             try {
-                const response = await fetch("https://ai-chatbot-nlp.vercel.app/api/chat?business=goodwins", {
+                const response = await fetch("https://ai-chatbot-nlp.vercel.app/api/chat?business=iu", {
                     method: "POST",
                     headers: { 
                         "Content-Type": "application/json"
@@ -668,7 +668,7 @@
         // Load initial greeting
         (async function loadInitial() {
             try {
-                const response = await fetch("https://ai-chatbot-nlp.vercel.app/api/initial-message?business=goodwins");
+                const response = await fetch("https://ai-chatbot-nlp.vercel.app/api/initial-message?business=iu");
                 const data = await response.json();
                 
                 if (data.message) {
@@ -703,3 +703,4 @@
     </script>
 </body>
 </html>
+
